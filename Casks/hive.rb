@@ -1,13 +1,13 @@
 cask "hive" do
-  version "1.3.8"
+  version "1.3.9"
 
   on_arm do
-    sha256 "2aca2ded1126fa53bb41765fc77efde38d4ccae0075ba239b991581045a107eb"
+    sha256 "4222e98db2da5451a4f30d966643bcc04287a12cef2ba9f22352b035d73d114f"
     url "https://github.com/morapelker/hive/releases/download/v#{version}/Hive-#{version}-arm64.dmg"
   end
 
   on_intel do
-    sha256 "d0fefd2e50380b177bde6fe14a91ad0320ebbdcbea0c7655d0fed249783af9b9"
+    sha256 "8be284ec131c4990e903a5bb7b61a2107d11a279b1d2ea883d944ea3a1c165b8"
     url "https://github.com/morapelker/hive/releases/download/v#{version}/Hive-#{version}.dmg"
   end
 
